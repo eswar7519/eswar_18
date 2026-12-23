@@ -1,0 +1,6 @@
+{
+  "name": "ClearDesk",
+  "description": "AI-powered customer support platform with human-in-the-loop approval workflows, RAG knowledge base, and full audit trails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
